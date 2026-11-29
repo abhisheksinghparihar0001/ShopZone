@@ -318,6 +318,8 @@ minikube version
 ```bash
 helm version
 ```
+
+---
 ---
 ---
 
