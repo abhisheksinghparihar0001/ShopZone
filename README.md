@@ -267,6 +267,7 @@ Recommended:
 * Storage: 30 GB+
 
 ---
+---
 
 ## Operating System
 
