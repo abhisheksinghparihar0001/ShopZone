@@ -276,6 +276,7 @@ Recommended:
 * Ubuntu 20.04 / 22.04 LTS
 
 ---
+---
 
 ## Required Software
 
