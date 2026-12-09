@@ -288,6 +288,7 @@ Recommended:
 git --version
 ```
 
+---
 ### Docker
 
 ```bash
